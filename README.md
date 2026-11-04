@@ -27,8 +27,8 @@ Everything you need to run the application (including the pre-trained ML models)
 
 1.  **Clone the Repository**:
     ```bash
-    git clone https://github.com/sudarsan2507-hue/Teachers_pet.git
-    cd Teachers_pet
+    git clone https://github.com/sudarsan2507-hue/Personalised-Pedagogical-Assistant.git
+    cd Personalised-Pedagogical-Assistant
     ```
 
 2.  **Install Dependencies**:
