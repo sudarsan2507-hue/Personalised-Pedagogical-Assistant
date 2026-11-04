@@ -271,7 +271,7 @@ def _plagiarism_alerts(subs: list[dict]) -> None:
         try:
             source_info = s["reason"].split("Source:")[1].strip()
             st.error(f"**Student:** {s['student_name']} | **Alert:** {source_info}")
-        except:
+        except Exception:
             st.error(f"**Student:** {s['student_name']} | **Alert Flagged**")
 
 

@@ -1,4 +1,4 @@
-from services.session_service import check_plagiarism, get_session, submit_student_response
+from services.session_service import submit_student_response
 
 print("Creating session...")
 from services.session_service import create_session

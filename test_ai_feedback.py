@@ -1,4 +1,4 @@
-from services.session_service import create_session, submit_student_response, get_submissions
+from services.session_service import create_session, submit_student_response
 
 print("1. Creating session for 'ai_feedback_test'...")
 question_text = "What is the primary difference between a Shallow Copy and a Deep Copy in Python?"

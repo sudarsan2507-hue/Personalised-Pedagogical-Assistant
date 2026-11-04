@@ -1,4 +1,4 @@
-from services.session_service import create_session, submit_student_response, get_submissions
+from services.session_service import create_session, submit_student_response
 
 print("1. Creating session for 'mimicry_fuzzy_test'...")
 question_text = "How does the Python Global Interpreter Lock (GIL) affect multi-threading?"

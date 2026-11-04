@@ -10,7 +10,6 @@ Design principles:
 import sqlite3
 import contextlib
 import math
-from pathlib import Path
 
 import config
 
